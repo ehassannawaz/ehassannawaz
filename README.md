@@ -19,6 +19,12 @@ Right now I'm the AI Automation Engineer at [OPT Link Hub](https://www.optlinkhu
 
 **Prestige Ride automations.** n8n workflows for Authorize.net verification on 5,000+ payments a month and for the company newsletter, plus GoHighLevel automation workflows and validated data imports into the CRM.
 
+**Back-office automations for a Canadian M&A advisory firm.** A bookkeeping bot in Zoho Cliq on QuickBooks Online that records owner-approved receipts straight into the live books, a read-only month-end close pack built around what the QuickBooks API cannot do, a sale briefing generator where Claude turns a company website and an industry deck into a finished deck, and a Cliq bot for the team's meeting history, with the meeting capture moved off n8n and proven row for row by a test.
+*Stack: Supabase Edge Functions (Deno, TypeScript), QuickBooks Online API, Zoho Cliq and CRM, Claude API, Google Sheets and Slides APIs, pg_cron.*
+
+**[CV screening agent](https://github.com/ehassannawaz/cv-screening-agent).** Public n8n workflow: a resume PDF and a job description go in, Gemini returns a structured verdict, and guards on both sides of the model stop unreadable files and invalid scores before anything is saved.
+*Stack: n8n, Gemini structured output.*
+
 **[StellaFlo](https://stellaflo.com).** My own studio. I finish, fix and run apps founders built fast with AI tools, so they hold up with real users. It starts with a 3-day Production Check: a plain-English report of every security gap, broken flow and launch blocker, ranked by risk, with a fixed price to fix them.
 
 ---
@@ -34,8 +40,6 @@ Public and verifiable:
 Selected numbers from public portfolio work:
 
 - 14,000-record data quality automation. Duplicates dropped from 23% to under 1%.
-- Email-routing AI agent. Handling time cut 70%.
-- SaaS onboarding flow. Setup went from two days to 30 minutes.
 - Roughly $50,000 in documented annual cost savings across client engagements.
 
 ---
