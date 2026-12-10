@@ -39,7 +39,7 @@ Public and verifiable:
 
 Selected numbers from public portfolio work:
 
-- 14,000-record data quality automation. Duplicates dropped from 23% to under 1%.
+- Zoho CRM clean-up for an M&A advisory firm: about 100,000 records, roughly 20,000 duplicate, invalid and outdated records removed, unused fields retired.
 - Roughly $50,000 in documented annual cost savings across client engagements.
 
 ---
