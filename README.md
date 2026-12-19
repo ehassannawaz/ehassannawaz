@@ -2,7 +2,7 @@
 
 I take apps built fast with AI tools (Lovable, Bolt, Replit, Base44, Claude), or left half-done by a developer, live and safe: logins, payments, database rules, hosting and monitoring. I also build production Claude systems and full-stack SaaS. Live products, not prototypes.
 
-Right now I'm the AI Automation Engineer at [OPT Link Hub](https://www.optlinkhub.com), on-site in Lahore, building the analytics platform, automations and AI tooling for a US ground-transportation company. Based in Pakistan, working US EST / PST hours.
+Right now I'm the AI Automation Engineer at [Prestige Ride](https://prestigeride.com), a US chauffeur and black car company, on-site in Lahore, building its analytics platform, automations and AI tooling. Based in Pakistan, working US EST / PST hours.
 
 ---
 
@@ -14,7 +14,7 @@ Right now I'm the AI Automation Engineer at [OPT Link Hub](https://www.optlinkhu
 **Gated M&A marketplace for a Canadian M&A advisory firm.** Live gated B2B acquisition marketplace connecting qualified buyers with confidential M&A deals. Three-tier freemium model (public pipeline, then verified buyer, then a paid premium tier with early access). Digital NDA signature capture with in-portal PDF generation, 6-step buyer intake form, admin moderation queues, bi-directional Zoho CRM sync via OAuth edge functions. Multi-layered RBAC via Supabase RLS with BEFORE-triggers preventing privilege escalation, a public "blind columns" view separated from confidential data at the database layer, and full Stripe subscription billing with webhook-driven tier changes. Real-time admin notification feed with per-admin read state.
 *Stack: React 19, Vite, TypeScript, Tailwind v4, Supabase (Postgres + RLS + storage + edge functions), Stripe, Zoho CRM, Resend, react-signature-canvas, jspdf.*
 
-**Analytics platform for a US ground-transportation company.** A production business-intelligence app that I built and run as the sole engineer, used by the C-suite, finance, marketing and operations. 8 executive dashboards and 4 data reports, reusable data grids with a filter builder, saved views and formula columns, and an export engine that streams 100,000+ rows to Excel, CSV and PDF. A near-real-time sync from a production MongoDB into the reporting database, with every financial figure reconciled to the cent by independent SQL audits. Role-based access at page, section, column and data-scope level, enforced on the server. A remote MCP server with OAuth 2.1 so Claude, ChatGPT and Cursor can query live figures read-only, by role. 111 versioned releases in about 11 weeks, with 1,000+ automated tests run on three database engines. First built on Next.js and Supabase, then migrated to a Laravel JSON API and a React SPA with parity proven field by field. The detail is under NDA, and I am happy to walk through the approach on a call.
+**Analytics platform at Prestige Ride.** A production business-intelligence app that I built and run as the sole engineer, used by the C-suite, finance, marketing and operations. 8 executive dashboards and 4 data reports, reusable data grids with a filter builder, saved views and formula columns, and an export engine that streams large exports to Excel, CSV and PDF. A near-real-time sync from a production MongoDB into the reporting database, with every financial figure reconciled to the cent by independent SQL audits. Role-based access at page, section, column and data-scope level, enforced on the server. A remote MCP server with OAuth 2.1 so Claude, ChatGPT and Cursor can query live figures read-only, by role. 111 versioned releases in about 11 weeks, with 1,000+ automated tests run on three database engines. First built on Next.js and Supabase, then migrated to a Laravel JSON API and a React SPA with parity proven field by field. The detail is under NDA, and I am happy to walk through the approach on a call.
 *Stack: Laravel (PHP), React 19, TypeScript, Tailwind v4, MySQL and MariaDB, MongoDB, Pest, Vitest. First version: Next.js 16, Supabase, Upstash Redis, Vercel.*
 
 **Automations for the same company.** 8 production n8n workflows across a payment gateway, CRM, telephony and uptime monitoring, with a backup before every change, pinned-data tests and approval gates for anything that touches customers or money.
@@ -102,7 +102,7 @@ Native iOS / Android publishing and Apple App Store / Google Play submissions ar
 
 ### Currently
 
-Full-time at OPT Link Hub, an ongoing contract with a Canadian M&A advisory firm (since August 2025), and [StellaFlo](https://stellaflo.com), where I take two launch projects a month.
+Full-time at Prestige Ride, an ongoing contract with a Canadian M&A advisory firm (since August 2025), and [StellaFlo](https://stellaflo.com), where I take two launch projects a month.
 
 **Book a 30-minute intro call:** [calendly.com/ehassannawaz/intro-call](https://calendly.com/ehassannawaz/intro-call)
 
