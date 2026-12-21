@@ -78,19 +78,17 @@ For technical evaluation I run architecture walk-throughs live on a call with sc
 
 ### Stack I ship on daily
 
-**AI:** Claude Code (daily driver for architecture and pair-programming), Anthropic SDK direct, Claude Agent SDK, Claude Skills, prompt caching, prompt engineering, anti-hallucination guardrail design, structured LLM output with JSON schema validation, streaming responses (NDJSON), human-in-the-loop review patterns
+**AI & LLM:** Claude API and Agent SDK (prompt caching, guardrails, structured outputs, NDJSON streaming), OpenAI API, AI agents, RAG, MCP servers, LLM evals
 
-**Frontend:** React 19, Next.js 15/16, TypeScript, Tailwind v4, Vite, shadcn/ui, Radix UI, Recharts, TanStack Query, TanStack Table
+**Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
 
-**Backend:** Supabase (Auth, Postgres with RLS, storage, Edge Functions, Realtime), MongoDB, Deno, Node.js
+**Backend & Data:** Supabase (PostgreSQL, RLS, Edge Functions, Realtime), Node.js, Python, Laravel (PHP), MySQL, MongoDB
 
-**Payments and email:** Stripe (subscriptions, trials, webhooks, customer portal), Resend
+**Automation & Integration:** n8n, Zapier, Make, REST APIs, OAuth 2.0, webhooks
 
-**Infrastructure:** Vercel, Netlify, GitHub Actions, Upstash Redis
+**CRM, Payments & Books:** Stripe (subscriptions, webhooks), QuickBooks Online API, Zoho CRM (Deluge), HubSpot, GoHighLevel
 
-**Automation:** n8n (primary), Zapier, Make, Zoho Flow, Pipedream
-
-**CRM:** Zoho, HubSpot, GoHighLevel, Salesforce (mid-market)
+**Cloud & Tooling:** Vercel, Google Cloud, GitHub Actions, Claude Code
 
 ---
 
